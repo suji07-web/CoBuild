@@ -1,7 +1,6 @@
 # CoBuild
 
 Cobuild is a student innovation platform that connects students, ideas, teams, and mentors.
-
 ## Project structure
 
 - `backend` — Node.js, Express, and MongoDB API
