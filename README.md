@@ -1,6 +1,6 @@
-# InnoBridge
+# CoBuild
 
-InnoBridge is a student innovation platform that connects students, ideas, teams, and mentors.
+Cobuild is a student innovation platform that connects students, ideas, teams, and mentors.
 
 ## Project structure
 
@@ -31,7 +31,7 @@ The `ml` folder contains a Python FastAPI service using scikit-learn's `RandomFo
 
 ### Run on Windows
 
-1. Keep MongoDB running and make sure the `innobridge` database is available.
+1. Keep MongoDB running and make sure the `CoBuild` database is available.
 2. Open a terminal in `ml` and create a virtual environment:
    ```powershell
    py -m venv .venv
@@ -39,7 +39,7 @@ The `ml` folder contains a Python FastAPI service using scikit-learn's `RandomFo
    python -m pip install --upgrade pip
    pip install -r requirements.txt
    ```
-3. Copy `.env.example` to `.env` if you need to change the MongoDB connection or port. The default connects to `mongodb://127.0.0.1:27017`, database `innobridge`.
+3. Copy `.env.example` to `.env` if you need to change the MongoDB connection or port. The default connects to `mongodb://127.0.0.1:27017`, database `CoBuild`.
 4. Start the ML service:
    ```powershell
    uvicorn main:app --host 127.0.0.1 --port 8000 --reload
